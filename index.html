@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="2110 Sanctuary Studios — an indie game and entertainment venture building worlds, one line of code at a time.">
+<meta name="keywords" content="indie game studio, game development, SamIssac Gameworks, Projekt Schuele, YayNay, 2110 Sanctuary Studios">
+<meta property="og:title" content="2110 Sanctuary Studios">
+<meta property="og:description" content="We build games, apps, and digital experiences with heart.">
+<meta property="og:type" content="website">
+<title>2110 Sanctuary Studios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a href="#main-content" class="skip">Skip to main content</a>
+
+<!-- PIXEL SPRITES (decorative) -->
+<div aria-hidden="true" id="sprites"></div>
+
+<!-- NAV -->
+<nav role="navigation" aria-label="Main navigation">
+  <div class="nav-logo" onclick="showPage('home')" role="link" tabindex="0" onkeydown="if(event.key==='Enter')showPage('home')" aria-label="2110 Sanctuary Studios home">
+    <span class="nav-logo-top">2110 SANCTUARY</span><em>Studios LLC</em>
+  </div>
+  <ul class="nav-links" id="nav-links" role="menubar">
+    <li role="none"><a id="nav-home" class="active" onclick="showPage('home');return false;" href="#" role="menuitem">Home</a></li>
+    <li role="none"><a id="nav-about" onclick="showPage('about');return false;" href="#" role="menuitem">About</a></li>
+    <li role="none"><a id="nav-team" onclick="showPage('team');return false;" href="#" role="menuitem">Team</a></li>
+    <li role="none"><a id="nav-products" onclick="showPage('products');return false;" href="#" role="menuitem">Games &amp; Products</a></li>
+  </ul>
+  <div class="nav-credits" aria-hidden="true">CREDITS: ∞</div>
+  <button class="nav-burger" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleNav(this)">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<main id="main-content">
+
+<!-- ===================== HOME ===================== -->
+<div id="page-home" class="page active" role="region" aria-label="Home">
+
+  <section class="hero" aria-labelledby="hero-h1">
+    <div class="hero-pixelgrid" aria-hidden="true"></div>
+    <div class="hero-atmos" aria-hidden="true"></div>
+
+    <div style="position:relative;z-index:1">
+      <p class="hero-pre">LOADING GAME STUDIO...</p>
+
+      <!-- LOGO IMAGE -->
+      <img
+        src="/mnt/user-data/uploads/FullSizeRender.jpeg"
+        alt="2110 Sanctuary Studios logo — illustrated sanctuary house with neon green lettering"
+        class="hero-logo-img"
+        id="logo-img"
+      >
+
+      <h1 id="hero-h1" class="sr-only">2110 Sanctuary Studios</h1>
+
+      <p class="hero-tagline">
+        Indie games crafted with passion.<br>
+        <em>Built by a family of players. Made for everyone.</em>
+      </p>
+
+      <div class="hero-cta">
+        <a href="#" onclick="showPage('products');return false;" class="btn btn-green">▶ See Our Games</a>
+        <a href="#" onclick="showPage('about');return false;" class="btn btn-outline">WHO WE ARE</a>
+      </div>
+
+      <div class="hero-bar" aria-label="Studio progress bar">
+        <span>STUDIO HP</span>
+        <div class="hp-bar-wrap" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Full health">
+          <div class="hp-bar-fill"></div>
+        </div>
+        <span>MAX</span>
+      </div>
+    </div>
+
+    <button class="hero-scroll" aria-label="Scroll down to content" onclick="document.querySelector('.stats-bar').scrollIntoView({behavior:'smooth'})">
+      ▼ SCROLL
+    </button>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar" role="region" aria-label="Studio at a glance">
+    <div class="stat-item">
+      <div class="stat-num" style="color:var(--green);text-shadow:0 0 10px rgba(57,255,90,.7)" aria-label="3 games in development">3</div>
+      <div class="stat-label">Games in Dev</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" style="color:var(--cyan);text-shadow:0 0 10px rgba(0,229,255,.7)" aria-label="PC and VR platforms">2</div>
+      <div class="stat-label">Platforms</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" style="color:var(--coral);text-shadow:0 0 10px rgba(255,69,96,.7)" aria-label="2 studio divisions">2</div>
+      <div class="stat-label">Divisions</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" style="color:var(--cyan);text-shadow:0 0 10px rgba(0,229,255,.7)" aria-label="Targeting Steam 2026">2026</div>
+      <div class="stat-label">Steam Target</div>
+    </div>
+  </div>
+
+  <!-- GAMES PREVIEW -->
+  <section class="section" aria-labelledby="games-h2">
+    <div class="container">
+      <p class="section-label">What We're Building</p>
+      <h2 class="section-title" id="games-h2">Games <span class="hi">In the Works</span></h2>
+      <p class="section-sub">Each game starts with a simple idea and a creator who owns it completely — designed, built, and shipped from the ground up.</p>
+      <div class="games-grid">
+
+        <article class="game-card" tabindex="0" aria-labelledby="gc1-title" onclick="showPage('products')">
+          <div class="game-card-art">
+            <span class="art-pixel" aria-hidden="true">🃏</span>
+            <span class="card-status st-dev" aria-label="Status: In Development">IN DEV</span>
+          </div>
+          <div class="game-card-body">
+            <h3 class="game-card-title" id="gc1-title">No Name Card Game</h3>
+            <p class="game-card-desc">Multiplayer strategy where the cards you play can destroy, protect, or turn the tide. Be the last player with their heart card standing.</p>
+            <p class="game-card-meta">PLATFORM: <span>PC / Steam</span></p>
+          </div>
+        </article>
+
+        <article class="game-card" tabindex="0" aria-labelledby="gc2-title" onclick="showPage('products')">
+          <div class="game-card-art">
+            <span class="art-pixel" aria-hidden="true">🦝</span>
+            <span class="card-status st-pre" aria-label="Status: Coming Soon">COMING SOON</span>
+          </div>
+          <div class="game-card-body">
+            <h3 class="game-card-title" id="gc2-title">Raccoons vs. Grandma</h3>
+            <p class="game-card-desc">Co-op chaos you didn't know you needed. Lovable wildlife misfits, VR support, and one very formidable Grandma standing in your way.</p>
+            <p class="game-card-meta">PLATFORM: <span>PC / VR</span></p>
+          </div>
+        </article>
+
+        <article class="game-card" tabindex="0" aria-labelledby="gc3-title" onclick="showPage('products')">
+          <div class="game-card-art" style="font-size:3rem">
+            <span class="art-pixel" aria-hidden="true">🎬 🤩</span>
+            <span class="card-status st-val" aria-label="Status: Beta">BETA</span>
+          </div>
+          <div class="game-card-body">
+            <h3 class="game-card-title" id="gc3-title">YayNay</h3>
+            <p class="game-card-desc">Your movie and show opinions, no essay required. Yay, Nay, or Meh — watch together, argue together, discover what's worth your time.</p>
+            <p class="game-card-meta">PLATFORM: <span>Web / Mobile</span></p>
+          </div>
+        </article>
+
+      </div>
+      <div style="text-align:center;margin-top:2.5rem">
+        <a href="#" onclick="showPage('products');return false;" class="btn btn-outline">VIEW ALL PROJECTS ▶</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIVISIONS -->
+  <section class="section" style="background:var(--bg2);border-top:2px solid var(--green-dark)" aria-labelledby="div-h2">
+    <div class="container">
+      <p class="section-label">The Studio</p>
+      <h2 class="section-title" id="div-h2">Two <span class="hi">Sides</span></h2>
+      <p class="section-sub">One studio. Two missions. Great games and the technology that powers them.</p>
+      <div class="div-grid">
+
+        <div class="div-card primary" role="region" aria-labelledby="sg-heading">
+          <div class="div-num" aria-hidden="true">01</div>
+          <p class="div-role">GAME STUDIO</p>
+          <h3 class="div-name" id="sg-heading">SamIssac Gameworks</h3>
+          <p class="div-desc">Where the games live. SamIssac Gameworks is our game development studio — building PC titles that are fun, original, and made with real care. Every game has a passionate creator behind it and a full team pushing it forward.</p>
+          <span class="div-chip chip-main">🎮 GAMES</span>
+        </div>
+
+        <div class="div-card secondary" role="region" aria-labelledby="ps-heading">
+          <div class="div-num" aria-hidden="true">02</div>
+          <p class="div-role">TECHNOLOGY &amp; APPS</p>
+          <h3 class="div-name" id="ps-heading">Projekt Schuele Endeavors</h3>
+          <p class="div-desc">The tech arm of 2110. Projekt Schuele builds software, digital products, and entertainment apps that expand what the studio can create — including YayNay, our social movie and TV rating platform.</p>
+          <span class="div-chip chip-support">⚙️ TECH &amp; APPS</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STAY TUNED -->
+  <section class="milestones" aria-labelledby="follow-h2">
+    <div class="container">
+      <p class="section-label">Stay in the Loop</p>
+      <h2 class="section-title" id="follow-h2">Games <span class="hi">Coming Soon</span></h2>
+      <div class="milestone-list" role="list">
+        <div class="milestone-item" role="listitem">
+          <div class="milestone-num">🃏</div>
+          <div class="milestone-content">
+            <h3>No Name Card Game</h3>
+            <p>A multiplayer card strategy game heading to Steam. Outwit, outlast, and be the last heart standing. Follow development as it unfolds.</p>
+          </div>
+        </div>
+        <div class="milestone-item" role="listitem">
+          <div class="milestone-num">🦝</div>
+          <div class="milestone-content">
+            <h3>Raccoons vs. Grandma</h3>
+            <p>A co-op chaos experience in the making — with VR on the horizon. The raccoons are scheming. Grandma is ready. You won't be.</p>
+          </div>
+        </div>
+        <div class="milestone-item" role="listitem">
+          <div class="milestone-num">🎬</div>
+          <div class="milestone-content">
+            <h3>YayNay — Entertainment App</h3>
+            <p>Rate movies and shows the way you actually feel — Yay, Nay, or Meh. Watch parties, social feeds, and smart discovery. Currently in beta.</p>
+          </div>
+        </div>
+        <div class="milestone-item" role="listitem">
+          <div class="milestone-num">🎮</div>
+          <div class="milestone-content">
+            <h3>More in the Sanctuary</h3>
+            <p>The studio is just getting started. More games, more ideas, more worlds — all being built by developers who play the games they make.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /HOME -->
+
+
+<!-- ===================== ABOUT ===================== -->
+<div id="page-about" class="page" role="region" aria-label="About 2110 Sanctuary Studios">
+
+  <div class="page-hero">
+    <div class="page-hero-grid" aria-hidden="true"></div>
+    <div class="page-hero-glow" aria-hidden="true"></div>
+    <div class="page-hero-inner">
+      <p class="page-hero-pre">About the Studio</p>
+      <h1>Built by<em style="color:var(--coral);font-style:normal;display:block;text-shadow:0 0 14px rgba(255,69,96,.45)">Players</em></h1>
+      <p class="page-hero-sub">We're a small indie studio making games we'd actually want to play. Passion project? Absolutely. Giving up? Never.</p>
+    </div>
+  </div>
+
+  <div class="about-body">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-story">
+          <p class="section-label" style="margin-bottom:1.5rem">Our Story</p>
+          <p>2110 Sanctuary Studios is an indie game and entertainment studio made up of developers, designers, and creators — a family who believes the best games come from people who genuinely love what they're making. We're not chasing trends or copying what's popular. We're building the games we've always wanted to play.</p>
+          <p>At the heart of the studio is <strong style="color:var(--text);font-weight:500">SamIssac Gameworks</strong> — our game development wing. Each game in our lineup is owned and driven by a dedicated creator, with the full team behind them providing feedback, ideas, and creative energy. It's a collaborative model that keeps the games personal and the process fun.</p>
+          <p>Alongside the games, <strong style="color:var(--text);font-weight:500">Projekt Schuele Endeavors</strong> handles our technology and entertainment apps — including YayNay, our social movie and TV rating platform. Think of it as the studio's digital playground beyond games.</p>
+          <div class="mission-box" role="blockquote">
+            <p>We build fun, original games and digital experiences — made by developers who play, for people who play.</p>
+          </div>
+          <p>We're a family-run studio and proud of it. Every game here has a real person behind it who cares deeply about what they're building. That energy shows up in the work — and we think you'll feel it when you play.</p>
+        </div>
+
+        <div>
+          <div class="values-list" aria-label="Studio values">
+            <div class="value-item"><h3>🎮 Made by Gamers</h3><p>Every creator at 2110 is also a player. We make games we'd actually sit down and play ourselves — that's the whole filter.</p></div>
+            <div class="value-item"><h3>🎯 Originality Over Formula</h3><p>We're not here to make the next whatever is trending. SamIssac Gameworks is about original ideas, executed with real craft.</p></div>
+            <div class="value-item"><h3>🤝 Collaborative by Nature</h3><p>Every game benefits from the whole team's perspective. Honest feedback and creative energy flow freely across every project.</p></div>
+            <div class="value-item"><h3>🚀 Finish What You Start</h3><p>Ideas are cheap. Shipped games are everything. We're committed to getting our games into players' hands — start to finish.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /ABOUT -->
+
+
+<!-- ===================== TEAM ===================== -->
+<div id="page-team" class="page" role="region" aria-label="Meet the team">
+
+  <div class="page-hero">
+    <div class="page-hero-grid" aria-hidden="true"></div>
+    <div class="page-hero-glow" aria-hidden="true"></div>
+    <div class="page-hero-inner">
+      <p class="page-hero-pre">The People</p>
+      <h1>The Crew<em style="color:var(--cyan);font-style:normal;display:block;text-shadow:0 0 14px rgba(0,229,255,.45)">Behind the Games</em></h1>
+      <p class="page-hero-sub">A family of developers, designers, and creators — each one a player first. This is the team making it happen.</p>
+    </div>
+  </div>
+
+  <div class="team-section" style="padding:5rem 1.5rem">
+    <div class="container">
+      <p class="section-label" style="margin-bottom:2rem">Game Developers</p>
+      <div class="founders-grid">
+
+        <!-- STEVEN -->
+        <article class="member-card" aria-labelledby="m-steven">
+          <div class="member-photo" id="steven-wrap">
+            <img src="https://picsum.photos/seed/steven/300/300" alt="Steven Waters headshot" style="width:100%;height:100%;object-fit:cover;object-position:top center;position:absolute;inset:0;z-index:1;image-rendering:auto">
+            <div class="member-photo-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="member-body">
+            <h2 class="member-name" id="m-steven">Steven Waters</h2>
+            <p class="member-title">Co-Founder · Creative &amp; Tech Director</p>
+            <div class="member-roles" aria-label="Specialties">
+              <span class="role-pill">Software Dev</span>
+              <span class="role-pill">Creative Direction</span>
+              <span class="role-pill">App Design</span>
+            </div>
+            <p class="member-project"><strong>Building:</strong> YayNay — a social movie &amp; TV rating app. The creative glue across everything the studio makes.</p>
+          </div>
+        </article>
+
+        <!-- SAMUEL -->
+        <article class="member-card" aria-labelledby="m-samuel">
+          <div class="member-photo" id="samuel-wrap">
+            <img src="https://picsum.photos/seed/samuel/300/300" alt="Samuel Waters headshot" style="width:100%;height:100%;object-fit:cover;object-position:top center;position:absolute;inset:0;z-index:1;image-rendering:auto">
+            <div class="member-photo-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="member-body">
+            <h2 class="member-name" id="m-samuel">Samuel Waters</h2>
+            <p class="member-title">Co-Founder · Game Architect</p>
+            <div class="member-roles" aria-label="Specialties">
+              <span class="role-pill">Unity Dev</span>
+              <span class="role-pill">Game Design</span>
+              <span class="role-pill">Visual &amp; Audio</span>
+            </div>
+            <p class="member-project"><strong>Building:</strong> No Name Card Game — a sharp multiplayer card strategy game for PC and Steam.</p>
+          </div>
+        </article>
+
+        <!-- ISAAC -->
+        <article class="member-card" aria-labelledby="m-isaac">
+          <div class="member-photo" id="isaac-wrap">
+            <img src="https://picsum.photos/seed/isaac/300/300" alt="Isaac Boeren headshot" style="width:100%;height:100%;object-fit:cover;object-position:top center;position:absolute;inset:0;z-index:1;image-rendering:auto">
+            <div class="member-photo-overlay" aria-hidden="true"></div>
+          </div>
+          <div class="member-body">
+            <h2 class="member-name" id="m-isaac">Isaac Boeren</h2>
+            <p class="member-title">Co-Founder · Game Architect</p>
+            <div class="member-roles" aria-label="Specialties">
+              <span class="role-pill">Blender</span>
+              <span class="role-pill">VR Development</span>
+              <span class="role-pill">Game Design</span>
+            </div>
+            <p class="member-project"><strong>Building:</strong> Raccoons vs. Grandma — a co-op chaos game with VR ambitions and seriously good vibes.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="section-label" style="margin-bottom:2rem;color:var(--coral)">
+        <span style="color:var(--coral)">▸</span> Studio Support
+      </p>
+      <div class="support-grid">
+
+        <div class="support-card" role="article">
+          <div class="support-photo" id="michael-wrap">
+            <img src="https://picsum.photos/seed/michael/300/300" alt="Michael Waters photo" style="width:100%;height:100%;object-fit:cover;object-position:top center;position:absolute;inset:0;z-index:1;image-rendering:auto">
+            <div class="support-photo-overlay" aria-hidden="true"></div>
+          </div>
+          <h3 class="support-name">Michael Waters</h3>
+          <p class="support-role">Studio Operations</p>
+          <p class="support-desc">Keeps the engine running — managing projects and making sure the studio has everything it needs to create.</p>
+        </div>
+
+        <div class="support-card" role="article">
+          <div class="support-photo" id="suzanne-wrap">
+            <img src="https://picsum.photos/seed/suzanne/300/300" alt="Suzanne Boeren photo" style="width:100%;height:100%;object-fit:cover;object-position:top center;position:absolute;inset:0;z-index:1;image-rendering:auto">
+            <div class="support-photo-overlay" aria-hidden="true"></div>
+          </div>
+          <h3 class="support-name">Suzanne Boeren</h3>
+          <p class="support-role">Finance &amp; Operations</p>
+          <p class="support-desc">The business backbone of 2110 — keeping finances sharp and operations smooth across the whole studio.</p>
+        </div>
+
+        <div class="support-card" role="article">
+          <div class="support-photo" id="david-wrap">
+            <img src="https://picsum.photos/seed/david/300/300" alt="David Boeren photo" style="width:100%;height:100%;object-fit:cover;object-position:top center;position:absolute;inset:0;z-index:1;image-rendering:auto">
+            <div class="support-photo-overlay" aria-hidden="true"></div>
+          </div>
+          <h3 class="support-name">David Boeren</h3>
+          <p class="support-role">Gameplay &amp; Tech Advisor</p>
+          <p class="support-desc">A player's perspective and a developer's eye — providing gameplay and technical guidance across all studio projects.</p>
+        </div>
+
+        <div class="support-card" role="article">
+          <div class="support-photo" id="jeannie-wrap">
+            <img src="https://picsum.photos/seed/jeannie/300/300" alt="Jeannie Waters photo" style="width:100%;height:100%;object-fit:cover;object-position:top center;position:absolute;inset:0;z-index:1;image-rendering:auto">
+            <div class="support-photo-overlay" aria-hidden="true"></div>
+          </div>
+          <h3 class="support-name">Jeannie Waters</h3>
+          <p class="support-role">Research &amp; Strategy</p>
+          <p class="support-desc">Understands the market, the players, and what makes games connect — keeping the studio's work grounded in the real world.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</div><!-- /TEAM -->
+
+
+<!-- ===================== PRODUCTS ===================== -->
+<div id="page-products" class="page" role="region" aria-label="Games, products and services">
+
+  <div class="page-hero">
+    <div class="page-hero-grid" aria-hidden="true"></div>
+    <div class="page-hero-glow" aria-hidden="true"></div>
+    <div class="page-hero-inner">
+      <p class="page-hero-pre">What We're Building</p>
+      <h1>Games &amp;<em style="color:var(--coral);font-style:normal;display:block;text-shadow:0 0 14px rgba(255,69,96,.45)">Products</em></h1>
+      <p class="page-hero-sub">From digital card games to VR co-op chaos to entertainment apps — everything shipping under the 2110 Sanctuary umbrella.</p>
+    </div>
+  </div>
+
+  <section class="products-section" style="padding:5rem 1.5rem">
+    <div class="container">
+
+      <div class="filter-bar" role="group" aria-label="Filter products by category">
+        <button class="filter-btn active" onclick="filterProducts('all',this)">ALL</button>
+        <button class="filter-btn" onclick="filterProducts('game',this)">🎮 GAMES</button>
+        <button class="filter-btn" onclick="filterProducts('app',this)">📱 APPS</button>
+        <button class="filter-btn" onclick="filterProducts('service',this)">⚙️ SERVICES</button>
+      </div>
+
+      <!-- GAMES -->
+      <div id="cat-game">
+        <p class="section-label">SamIssac Gameworks</p>
+        <h2 class="section-title" style="font-size:clamp(2rem,5vw,4rem);margin-bottom:2rem">Games <span class="hi">in the Works</span></h2>
+
+        <div class="product-full" role="article" aria-labelledby="p-cardgame">
+          <div class="product-full-inner">
+            <div class="product-art pa-lime"><span class="art-emoji" aria-hidden="true" style="font-size:5rem">🃏</span></div>
+            <div class="product-detail">
+              <span class="product-badge pb-game">🎮 PC · STEAM</span>
+              <h3 class="product-name" id="p-cardgame">No Name<br>Card Game</h3>
+              <p class="product-desc">A multiplayer card game where strategy, luck, and a little chaos collide. Use numbered cards and special power abilities to protect yourself and take out your rivals. The goal is simple: be the last player with their heart card still in play. Designed for PC and heading to Steam — built by family, made for everyone.</p>
+              <div class="product-meta">
+                <div class="meta-item"><span class="meta-label">Genre</span><span class="meta-value">Strategy / Card</span></div>
+                <div class="meta-item"><span class="meta-label">Mode</span><span class="meta-value">Multiplayer</span></div>
+                <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-value">PC / Steam</span></div>
+                <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value mv-green">■ In Development</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-full" role="article" aria-labelledby="p-raccoons">
+          <div class="product-full-inner">
+            <div class="product-art pa-amber"><span class="art-emoji" aria-hidden="true" style="font-size:5rem">🦝</span></div>
+            <div class="product-detail">
+              <span class="product-badge pb-game">🎮 PC / VR</span>
+              <h3 class="product-name" id="p-raccoons">Raccoons vs.<br>Grandma</h3>
+              <p class="product-desc">A co-op game built for chaos and laughs. You and your crew play as scrappy raccoons on a mission — and standing between you and victory is one very determined Grandma. Featuring Blender-crafted environments, co-op mechanics, and VR support on the horizon. This one is going to be ridiculous in the best way.</p>
+              <div class="product-meta">
+                <div class="meta-item"><span class="meta-label">Genre</span><span class="meta-value">Co-op / Chaos</span></div>
+                <div class="meta-item"><span class="meta-label">Mode</span><span class="meta-value">Co-op</span></div>
+                <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-value">PC / VR</span></div>
+                <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value mv-coral">■ Coming Soon</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- APPS -->
+      <div id="cat-app" style="margin-top:5rem">
+        <p class="section-label" style="color:var(--cyan)"><span style="color:var(--cyan)">▸</span> Projekt Schuele Endeavors</p>
+        <h2 class="section-title" style="font-size:clamp(2rem,5vw,4rem);margin-bottom:2rem">Digital <span style="color:var(--cyan);text-shadow:0 0 10px rgba(0,229,255,.4)">Apps</span></h2>
+
+        <div class="product-full" role="article" aria-labelledby="p-yaynay" style="border-color:rgba(0,229,255,.25)">
+          <div class="product-full-inner">
+            <div class="product-art pa-purple"><span class="art-emoji" aria-hidden="true" style="font-size:3.5rem">🎬<br><span style="font-size:2.5rem">🤩 🤮 😐</span></span></div>
+            <div class="product-detail">
+              <span class="product-badge pb-app">📱 WEB / MOBILE</span>
+              <h3 class="product-name" id="p-yaynay">YayNay</h3>
+              <p class="product-desc">Stop overthinking it — just react. YayNay is a movie and TV rating app built around three honest answers: Yay, Nay, or Meh. Host watch parties with friends, scroll a social feed of real reactions, dodge spoilers with blur-protected comments, and discover what's actually worth your time. Currently in beta.</p>
+              <div class="product-meta">
+                <div class="meta-item"><span class="meta-label">Category</span><span class="meta-value">Entertainment</span></div>
+                <div class="meta-item"><span class="meta-label">Features</span><span class="meta-value">Watch Parties · Social</span></div>
+                <div class="meta-item"><span class="meta-label">Platform</span><span class="meta-value">Web · Mobile</span></div>
+                <div class="meta-item"><span class="meta-label">Status</span><span class="meta-value mv-cyan">■ Beta</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="projekt-note" role="note">
+          <p class="projekt-note-label">About Projekt Schuele</p>
+          <h3>Projekt Schuele Endeavors</h3>
+          <p>The technology and apps division of 2110 Sanctuary Studios. Projekt Schuele builds software and digital entertainment products that complement and expand what the studio creates — from consumer apps like YayNay to the tools and services that power our games.</p>
+        </div>
+      </div>
+
+      <!-- SERVICES -->
+      <div id="cat-service" style="margin-top:5rem">
+        <p class="section-label">What We Do</p>
+        <h2 class="section-title" style="font-size:clamp(2rem,5vw,4rem);margin-bottom:.5rem">Our Work</h2>
+        <p style="color:var(--muted);font-size:.9rem;margin-bottom:0;line-height:1.75;max-width:520px">Games are our core — but 2110 Sanctuary Studios creates across the full spectrum of interactive and digital entertainment.</p>
+        <div class="services-grid">
+          <div class="service-card"><div class="service-icon">🎮</div><h3 class="service-name">PC Games</h3><p class="service-desc">Original, player-first PC games designed for Steam — from card strategy to co-op chaos. Built with care, shipped with pride.</p><p class="service-brand" style="color:var(--green)">SAMISSAC GAMEWORKS</p></div>
+          <div class="service-card"><div class="service-icon">🥽</div><h3 class="service-name">VR Experiences</h3><p class="service-desc">Immersive VR gameplay is on the horizon for Raccoons vs. Grandma — bringing the chaos into your living room in the wildest way possible.</p><p class="service-brand" style="color:var(--green)">SAMISSAC GAMEWORKS</p></div>
+          <div class="service-card"><div class="service-icon">📱</div><h3 class="service-name">Entertainment Apps</h3><p class="service-desc">Digital products built for the way people actually consume entertainment — social, opinionated, and fun. YayNay leads the way.</p><p class="service-brand">PROJEKT SCHUELE</p></div>
+          <div class="service-card"><div class="service-icon">🎬</div><h3 class="service-name">Digital Media</h3><p class="service-desc">Art, film, and creative content that pushes the studio's vision beyond the screen — storytelling in every format.</p><p class="service-brand">PROJEKT SCHUELE</p></div>
+          <div class="service-card"><div class="service-icon">⚙️</div><h3 class="service-name">Software &amp; Tech</h3><p class="service-desc">The technical backbone that powers everything we build — from custom tools and APIs to full-stack product development.</p><p class="service-brand">PROJEKT SCHUELE</p></div>
+          <div class="service-card"><div class="service-icon">🌐</div><h3 class="service-name">Web &amp; Mobile</h3><p class="service-desc">Cross-platform digital experiences built for the real world — responsive, fast, and designed with the end user in mind.</p><p class="service-brand">PROJEKT SCHUELE</p></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</div><!-- /PRODUCTS -->
+
+</main>
+
+<footer>
+  <div>
+    <div class="footer-logo">2110 SANCTUARY<em>Studios LLC</em></div>
+    <p class="footer-copy">© 2024–2025 2110 Sanctuary Studios LLC. All rights reserved.</p>
+  </div>
+  <div class="footer-right">
+    <p>SamIssac Gameworks</p>
+    <p>Projekt Schuele Endeavors</p>
+    <p>Tampa, FL &amp; Beyond</p>
+  </div>
+</footer>
+
+<!-- SR only util -->
+<style>.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}</style>
+<script src="js/scripts.js"></script>
+
+</body>
+</html>
